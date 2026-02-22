@@ -60,17 +60,6 @@ Comunicação realizada através de:
 
 ---
 
-## 📂 Estrutura do Projeto
-
-```bash
-org.example
-│
-├── Main.java        # Inicialização (cliente ou servidor)
-├── TcpServer.java   # Lógica do servidor
-└── TcpClient.java   # Cliente TCP
-```
-
----
 
 ## ⚙️ Como Executar
 
